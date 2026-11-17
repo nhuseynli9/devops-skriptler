@@ -1,5 +1,5 @@
 #!/bin/bash
 
 
-echo "Nginx servisi yoxlanilir"
+echo "Apache servisi yoxlanilir"
 systemctl status apache2
